@@ -4,13 +4,19 @@ Static Portuguese website for a cleaning business in Florianópolis and region. 
 
 ## Preview
 
-From this directory:
+To open the website on your computer:
+
+1. Open PowerShell or a terminal in this project folder (`A&N cleaning`).
+2. Start the local web server:
 
 ```powershell
 python -m http.server 5173 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:5173`. Stop the server with Ctrl+C. No dependency installation or build is required.
+3. Leave that terminal running and open `http://127.0.0.1:5173` in your browser. The homepage is `index.html`.
+4. When you are finished, return to the terminal and press Ctrl+C to stop the server.
+
+If `python` is not recognized, try `py -m http.server 5173 --bind 127.0.0.1`. No npm install or build step is required.
 
 ## Maintain
 
