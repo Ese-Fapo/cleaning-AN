@@ -537,6 +537,16 @@ body{ padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
    background: #edf5ee;
 }
 
+.hero_review{
+   border: 1px solid #d5e2d6;
+   background: #fff;
+   color: #173e30;
+   box-shadow: 0 4px 14px #173e300a;
+}
+
+.hero_review i:first-child{ color: #b68000; }
+.hero_review:hover{ background: #f2f7f1; }
+
 .hero_cta:focus-visible{
    outline: 3px solid #0077cc;
    outline-offset: 4px;
@@ -1464,6 +1474,13 @@ body:has(.booking_dialog[open]){ overflow: hidden; }
 a.footer_contact_item:hover span{ text-decoration: underline; text-underline-offset: 4px; }
 .footer_coverage{ display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #237443; font-size: .76rem; }
 .footer_signature{ display: flex; align-items: center; flex-wrap: wrap; gap: 0 .22em; padding: 12px 0 30px; color: #234b35; font-family: "Work Sans", sans-serif; font-size: clamp(2rem, 6.3vw, 4.85rem); font-weight: 600; letter-spacing: -.065em; line-height: 1.2; }
+.footer_review{ display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin: 0 0 28px; padding: 20px 22px; border: 1px solid #173e3026; border-radius: 16px; background: #fff; }
+.footer_review_copy{ display: grid; gap: 5px; }
+.footer_review_copy strong{ color: #173e30; font-family: "Work Sans", sans-serif; font-size: 1rem; }
+.footer_review_copy span{ color: #526454; font-size: .8rem; line-height: 1.6; }
+.site_footer .footer_review_link{ display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 11px 18px; border-radius: 999px; background: #173e30; color: #fff; font-size: .8rem; font-weight: 600; transition: background 180ms ease; }
+.footer_review_link i{ color: #f2d701; font-size: 1.1rem; }
+.site_footer .footer_review_link:hover{ background: #237443; }
 .footer_signature span{ color: #9fac8b; }
 .footer_signature > i{ margin-left: auto; padding-left: 12px; color: #597b3d; font-size: .7em; }
 .footer_legal{ display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; padding-top: 22px; border-top: 1px solid #173e3026; color: #64715d; font-size: .68rem; }
